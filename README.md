@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This repository has moved into the [Governed Agent Stack](https://github.com/Pawansingh3889/governed-agent-stack) monorepo.**
+>
+> Active development is now at [`packages/pii-veil/`](https://github.com/Pawansingh3889/governed-agent-stack/tree/main/packages/pii-veil).
+> This repo is archived and read-only. Its full commit history is preserved here;
+> new work, issues and releases happen in the monorepo.
+
+---
+
 # pii-veil
 
 [![PyPI](https://img.shields.io/pypi/v/pii-veil)](https://pypi.org/project/pii-veil/) [![Downloads](https://static.pepy.tech/badge/pii-veil)](https://pepy.tech/projects/pii-veil)
